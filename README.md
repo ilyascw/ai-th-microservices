@@ -96,7 +96,7 @@
 
 ## Схемы и PNG
 
-Исходная схема `Microservices.drawio` содержит текущую контейнерную диаграмму. Изменения версии v0.5 выделены на ней зелёным цветом. Команда `make png` создаёт `Microservices.png`. При необходимости `make png` вызывает `scripts/install-deps.sh` для установки draw.io Desktop для macOS ARM в `.tools/`.
+Исходная схема `Microservices.drawio` содержит контейнерную диаграмму версии v0.4. Схема версии v0.5 сохранена в `Microservices_v3.drawio`, изменения версии выделены на ней зелёным цветом. Команда `make png` создаёт `Microservices.png`. При необходимости `make png` вызывает `scripts/install-deps.sh` для установки draw.io Desktop для macOS ARM в `.tools/`.
 
 Причины изменений по версиям записаны в [логе решений](DECISIONS.md).
 

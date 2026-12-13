@@ -1,5 +1,5 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Containers v0.5" id="containers-v02">
+  <diagram name="Containers v0.2" id="containers-v02">
     <mxGraphModel dx="3072" dy="1781" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1560" pageHeight="1020" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -236,42 +236,6 @@
             <mxPoint x="-23.850000000000023" y="879" as="sourcePoint" />
             <mxPoint x="1720" y="879" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="user_events_chat_agent" edge="1" parent="1" source="3OKiUsp5EQUa_OY_cGBe-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.98;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5283;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeColor=#00A651;fontColor=#00A651;" target="chat_agent">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="anti_fraud" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeWidth=1;fontSize=15;strokeColor=#00A651;fontColor=#00A651;" value="Anti-Fraud Service" vertex="1">
-          <mxGeometry height="80" width="210" x="120" y="680" as="geometry" />
-        </mxCell>
-        <mxCell id="anti_fraud_db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=18;fillColor=#FFFFFF;strokeWidth=1;fontSize=14;strokeColor=#00A651;fontColor=#00A651;" value="Anti-Fraud_DB" vertex="1">
-          <mxGeometry height="80" width="170" x="140" y="785" as="geometry" />
-        </mxCell>
-        <mxCell id="anti_fraud_store" edge="1" parent="1" source="anti_fraud" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;labelBackgroundColor=#FFFFFF;strokeColor=#00A651;fontColor=#00A651;" target="anti_fraud_db" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="anti_fraud_identity" edge="1" parent="1" source="anti_fraud" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#00A651;fontColor=#00A651;" target="identity">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="80" y="720" />
-              <mxPoint x="80" y="460" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="user_events_anti_fraud" edge="1" parent="1" source="3OKiUsp5EQUa_OY_cGBe-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.51;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeColor=#00A651;fontColor=#00A651;" target="anti_fraud">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="680" y="720" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="legend_v05_line" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;endArrow=none;endFill=0;strokeColor=#00A651;" value="">
-          <mxGeometry relative="1" width="80" as="geometry">
-            <mxPoint x="40" y="-315" as="sourcePoint" />
-            <mxPoint x="120" y="-315" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="legend_v05_text" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#00A651;" value="- Изменения v0.5" vertex="1">
-          <mxGeometry height="30" width="130" x="130" y="-330" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
